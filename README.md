@@ -4,6 +4,8 @@
 
 [安装脚本](https://raw.githubusercontent.com/mesakas/100bcards-panel/main/100bcards-panel.user.js) · [打开游戏](https://100bcards.com/) · [English](#english)
 
+喜欢这个面板的话，可以点面板底部的「点这里请我喝咖啡~」，用支付宝或微信请我喝一杯 6 元的咖啡。也可以直接扫描[文末的收款码](#coffee)。
+
 ## 安装
 
 1. 安装 [Tampermonkey（篡改猴）](https://www.tampermonkey.net/)，再点击上方的「安装脚本」，在扩展中确认安装。
@@ -37,6 +39,8 @@
 
 [Install the userscript](https://raw.githubusercontent.com/mesakas/100bcards-panel/main/100bcards-panel.user.js) · [Open the game](https://100bcards.com/) · [Screenshots](#界面截图)
 
+If you enjoy the panel, click **Buy me a coffee** at the bottom of the panel to send CNY 6 via Alipay or WeChat Pay. You can also [scan the codes below](#coffee).
+
 ### Installation
 
 1. Install [Tampermonkey](https://www.tampermonkey.net/), open the userscript link above and confirm installation.
@@ -55,3 +59,19 @@ You can also install a downloaded `.user.js` file from **Dashboard → Utilities
 Packs drawn in advance keep their original results. If a pack’s theme has no character of the selected rarity, the panel picks another character of the same rarity. Progress and settings stay in your browser’s game storage. Auto-open starts off after a refresh. If a game update prevents the panel from loading, choose **Retry** or **Play original**. To keep playing the original version, disable the userscript and refresh. If you previously used an Edge local override, also turn off that override.
 
 Power By @XiaoMing
+
+<a id="coffee"></a>
+
+## 请我喝一杯咖啡 · Buy me a coffee
+
+每杯 6 元。请用对应的支付应用扫码，点击图片可查看原图。
+
+Each coffee is CNY 6. Scan with the matching payment app, or click an image to open it at full size.
+
+**支付宝 · Alipay**
+
+<a href="assets/alipay.jpg"><img src="assets/alipay.jpg" width="360" alt="支付宝 6 元收款码 · Alipay QR code for CNY 6"></a>
+
+**微信支付 · WeChat Pay**
+
+<a href="assets/wechat-pay.jpg"><img src="assets/wechat-pay.jpg" width="360" alt="微信支付 6 元收款码 · WeChat Pay QR code for CNY 6"></a>
